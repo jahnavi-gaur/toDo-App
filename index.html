@@ -1,28 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>To-Do App</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Todo App</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <div class="todo-app">
-            <h2>To-Do-List <img src="./images/icon.png" alt="icon-img"></h2>
-            <div class="row">
-                <input type="text" placeholder="enter your task" id="input-box">
-                <button id="add">Add</button>
-                 
-            </div>
-            <ul id="list-container">
-                <!-- <li class="checked">task 1</li>
-                <li>task 2</li>
-                <li>task 3</li> -->
-            </ul>
-        </div>
-        
+
+  <div class="container">
+    <div class="todo-app">
+      <h2>Advanced Todo App</h2>
+
+      <!-- Input Row -->
+      <div class="row">
+        <input type="text" id="input-box" placeholder="Enter your task">
+        <button id="add">Add</button>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filters">
+        <button onclick="renderTodos('all')">All</button>
+        <button onclick="renderTodos('completed')">Completed</button>
+        <button onclick="renderTodos('pending')">Pending</button>
+      </div>
+
+      <!-- Task List -->
+      <ul id="list-container"></ul>
+
     </div>
-    <script src="script.js"></script>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
